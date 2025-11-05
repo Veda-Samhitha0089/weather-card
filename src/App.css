@@ -1,38 +1,13 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+body { font-family: sans-serif; background: #f5f6fa; margin: 0; }
+.container { max-width: 900px; margin: auto; padding: 1rem; text-align: center; }
+.form { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-bottom: 1rem; }
+input { padding: .5rem; border-radius: 6px; border: 1px solid #ccc; width: 110px; }
+button { padding: .5rem 1rem; border: none; background: #4a90e2; color: white; border-radius: 6px; cursor: pointer; transition: .3s; }
+button:hover { background: #357ABD; }
+.error { color: red; font-size: .9rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.card { background: white; padding: 1rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); position: relative; transition: transform .2s; }
+.card:hover { transform: translateY(-5px); }
+.del { position: absolute; top: 8px; right: 10px; border: none; background: transparent; font-size: 1.2rem; cursor: pointer; }
+.time { color: gray; font-size: .8rem; }
+.empty { background: #fff; padding: 2rem; border-radius: 12px; color: #555; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
